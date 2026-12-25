@@ -111,7 +111,7 @@ public final class SmartCritClient implements ClientModInitializer {
                 || player.hasVehicle()
                 || player.isSprinting()
                 || player.getAbilities().flying
-                || || player.isGliding()
+                || player.isGliding()
                 || player.hasStatusEffect(StatusEffects.BLINDNESS)
                 || player.hasStatusEffect(StatusEffects.LEVITATION)) {
             return;
